@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0849a5">
+  <title>RT 006/001 | Rukun, Peduli, Maju</title>
+  <meta name="description" content="Website informasi, komunikasi, dan pelayanan warga RT 006/001.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#beranda" aria-label="Beranda RT 006/001">
+      <div class="shield">RT<br><b>006</b><br>001</div>
+      <div><strong>RT 006/001</strong><small>Kelurahan Jakasampurna – Bekasi Barat</small><em>Bersama Membangun Lingkungan yang Lebih Baik</em></div>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    <nav id="nav">
+      <a class="active" href="#beranda">⌂ Beranda</a>
+      <a href="#informasi">▤ Informasi</a>
+      <a href="#kas">▣ Transparansi</a>
+      <a href="#kegiatan">♧ Kegiatan</a>
+      <a href="#layanan">♙ Layanan</a>
+      <a href="#galeri">▧ Galeri</a>
+      <a href="#kontak">☎ Kontak</a>
+    </nav>
+    <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari informasi…"></label>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <span class="eyebrow">WEBSITE RESMI LINGKUNGAN WARGA</span>
+        <h1>Selamat Datang di<br>Website <span>RT 006/001</span></h1>
+        <p>Media informasi, komunikasi, dan pelayanan warga<br class="desktop"> untuk lingkungan kita bersama.</p>
+        <a class="btn yellow" href="#tentang">Tentang RT Kami <span>➜</span></a>
+      </div>
+      <div class="hero-motto">Rukun Warganya<br>Hidup Lingkungannya<br><b>Maju Bersamanya</b></div>
+    </section>
+
+    <section class="quicklinks" aria-label="Akses cepat">
+      <a href="#informasi"><span class="qicon blue">📢</span>Pengumuman Terbaru</a>
+      <a href="#kegiatan"><span class="qicon green">▦</span>Jadwal Kegiatan RT</a>
+      <a href="#kas"><span class="qicon purple">▤</span>Transparansi Kas RT</a>
+      <a href="#layanan"><span class="qicon teal">♧</span>Layanan Warga</a>
+      <a href="#galeri"><span class="qicon orange">▧</span>Galeri Kegiatan</a>
+      <a href="#layanan"><span class="qicon red">⚑</span>Lapor Masalah</a>
+    </section>
+
+    <div class="dashboard">
+      <section class="panel news" id="informasi" data-search="informasi pengumuman kerja bakti lingkungan">
+        <div class="panel-head"><h2>📢 Berita & Pengumuman</h2><a href="#informasi">Lihat Semua →</a></div>
+        <div class="news-body">
+          <div class="news-photo" role="img" aria-label="Ilustrasi kegiatan kerja bakti warga"></div>
+          <div class="news-text"><small class="date">📅 Pengumuman terbaru</small><h3>Kerja Bakti Lingkungan</h3>
+          <p>Jadwal dan informasi kegiatan warga akan diumumkan di sini. Silakan cek kembali untuk pembaruan resmi dari pengurus RT.</p>
+          <button class="btn bluebtn" onclick="showNotice('Detail pengumuman akan diisi oleh pengurus RT.')">Selengkapnya →</button></div>
+        </div>
+      </section>
+
+      <section class="panel" id="kas" data-search="transparansi kas pemasukan pengeluaran saldo">
+        <div class="panel-head"><h2>▥ Transparansi Kas RT</h2><a href="#kas">Lihat Detail →</a></div>
+        <div class="cash-content">
+          <div class="balance"><span>▣</span><div><small>Saldo Kas RT</small><strong>Data belum diisi</strong></div></div>
+          <div class="cash-row"><span>⬆ Pemasukan</span><b>—</b></div>
+          <div class="cash-row"><span>⬇ Pengeluaran</span><b>—</b></div>
+          <div class="cash-total"><span>Saldo akhir</span><b>—</b></div>
+          <p class="hint">Laporan kas resmi akan ditampilkan setelah data disetujui pengurus.</p>
+        </div>
+      </section>
+
+      <section class="panel" id="kegiatan" data-search="jadwal kegiatan kerja bakti rapat warga">
+        <div class="panel-head"><h2>▦ Jadwal Kegiatan</h2><a href="#kegiatan">Lihat Semua →</a></div>
+        <div class="events">
+          <div class="event"><div class="event-date">📅</div><div><b>Kerja Bakti Lingkungan</b><small>Jadwal menyusul</small></div></div>
+          <div class="event"><div class="event-date">👥</div><div><b>Rapat Warga</b><small>Jadwal menyusul</small></div></div>
+          <div class="event"><div class="event-date">🎉</div><div><b>Kegiatan Sosial</b><small>Informasi dari pengurus RT</small></div></div>
+        </div>
+      </section>
+    </div>
+
+    <div class="lower-grid">
+      <section class="panel gallery" id="galeri" data-search="galeri foto dokumentasi kegiatan warga">
+        <div class="panel-head"><h2>📷 Galeri Kegiatan</h2><a href="#galeri">Lihat Semua →</a></div>
+        <div class="gallery-cards">
+          <div class="gallery-placeholder"><span>📸</span><b>Kerja Bakti</b><small>Foto kegiatan warga</small></div>
+          <div class="gallery-placeholder greenbg"><span>🤝</span><b>Kebersamaan</b><small>Foto kegiatan warga</small></div>
+          <div class="gallery-placeholder orangebg"><span>🎊</span><b>Acara RT</b><small>Foto kegiatan warga</small></div>
+        </div>
+      </section>
+      <section class="panel services" id="layanan" data-search="layanan warga surat pengantar lapor lampu sampah keluhan">
+        <div class="panel-head"><h2>♙ Layanan Warga</h2><a href="#layanan">Ajukan Sekarang →</a></div>
+        <div class="service-list">
+          <button onclick="openService('Permohonan Surat Pengantar')"><span class="service-icon blue">▤</span><b>Surat<br>Pengantar</b></button>
+          <button onclick="openService('Laporan Lampu Mati')"><span class="service-icon green">💡</span><b>Lapor<br>Lampu Mati</b></button>
+          <button onclick="openService('Laporan Sampah')"><span class="service-icon orange">♻</span><b>Lapor<br>Sampah</b></button>
+          <button onclick="openService('Keluhan Lingkungan')"><span class="service-icon purple">🛡</span><b>Keluhan<br>Lingkungan</b></button>
+        </div>
+      </section>
+      <section class="panel contact" id="kontak" data-search="kontak ketua rt pengurus alamat">
+        <div class="panel-head"><h2>☎ Hubungi Kami</h2></div>
+        <div class="contact-body"><strong>[Nomor Kontak Pengurus RT]</strong><p>Jam pelayanan: [Hari & Jam]</p><p>RT 006/001<br>Kelurahan Jakasampurna, Kecamatan Bekasi Barat, Kota Bekasi, Jawa Barat</p><small>Nomor dan alamat akan diperbarui oleh pengurus.</small></div>
+      </section>
+    </div>
+
+    <section class="about panel" id="tentang" data-search="tentang rt visi misi pengurus">
+      <div><span class="eyebrow">TENTANG LINGKUNGAN KITA</span><h2>Rukun • Peduli • Maju</h2><p>Website ini menjadi ruang bersama untuk berbagi informasi, mempererat komunikasi, dan mendukung pelayanan warga RT 006/001.</p></div>
+      <div class="about-badge">🏡<br><b>Lingkungan<br>Nyaman & Aman</b></div>
+    </section>
+    <div id="noResults" class="no-results" hidden>Tidak ditemukan informasi yang cocok. Coba kata kunci lain.</div>
+  </main>
+
+  <footer><span>© 2026 RT 006/001 • Kelurahan Jakasampurna • Bekasi Barat • Kota Bekasi • Jawa Barat</span><b>Rukun · Peduli · Maju</b></footer>
+
+  <dialog id="serviceDialog">
+    <form method="dialog" class="dialog-card">
+      <button class="close" aria-label="Tutup">×</button>
+      <span class="eyebrow">LAYANAN WARGA</span><h2 id="serviceTitle">Pengajuan Layanan</h2>
+      <p>Form ini masih berupa contoh tampilan. Untuk menerima pengajuan secara online, perlu disambungkan ke WhatsApp atau sistem pengurus.</p>
+      <label>Nama warga<input placeholder="Nama lengkap"></label>
+      <label>Alamat / nomor rumah<input placeholder="Alamat di lingkungan RT"></label>
+      <label>Detail permohonan<textarea placeholder="Tuliskan kebutuhan atau laporan Anda"></textarea></label>
+      <button class="btn bluebtn" type="button" onclick="showNotice('Form demo. Pengiriman online akan diaktifkan setelah kontak pengurus ditambahkan.')">Kirim Pengajuan</button>
+    </form>
+  </dialog>
+  <dialog id="noticeDialog"><div class="dialog-card"><button class="close" onclick="document.getElementById('noticeDialog').close()">×</button><p id="noticeText"></p><button class="btn bluebtn" onclick="document.getElementById('noticeDialog').close()">Oke</button></div></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
